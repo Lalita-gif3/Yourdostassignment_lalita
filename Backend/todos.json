@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1761551882316",
+    "title": "Complete assignment",
+    "description": "Finish DSA problem",
+    "completed": false,
+    "createdAt": "2025-10-27T07:58:02.316Z",
+    "updatedAt": "2025-10-27T07:58:02.317Z"
+  },
+  {
+    "id": "1761551914404",
+    "title": "Complete assignment - DONE",
+    "description": "Finish DSA problem",
+    "completed": true,
+    "createdAt": "2025-10-27T07:58:34.404Z",
+    "updatedAt": "2025-10-27T07:59:57.792Z"
+  },
+  {
+    "id": "1761552003939",
+    "title": "Deploy backend to Render",
+    "description": "Deploy the todo API",
+    "completed": false,
+    "createdAt": "2025-10-27T08:00:03.939Z",
+    "updatedAt": "2025-10-27T08:00:03.939Z"
+  }
+]
